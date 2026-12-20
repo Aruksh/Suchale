@@ -11,6 +11,10 @@ Suchale is a real-time messaging web application built using the **MERN** stack 
 -  Responsive UI using Tailwind CSS
 -  Backend API built with Express.js
 
+##  Coming Soon
+
+We're actively working on new features and improvements for Suchale. Stay tuned for updates!
+
 ##  Tech Stack
 
 **Frontend:**
